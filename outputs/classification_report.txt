@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+ Parasitized       0.87      0.02      0.05      2756
+  Uninfected       0.51      1.00      0.67      2756
+
+    accuracy                           0.51      5512
+   macro avg       0.69      0.51      0.36      5512
+weighted avg       0.69      0.51      0.36      5512

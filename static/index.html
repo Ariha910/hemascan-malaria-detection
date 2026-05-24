@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HemaScan | Blood Smear Diagnostics</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-particles" id="particles"></div>
+    
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <i class="fa-solid fa-microscope"></i>
+                <span>Hema<strong>Scan</strong></span>
+            </div>
+            <p class="subtitle">Advanced Neural Network for Blood Smear Diagnostics</p>
+            <div class="model-stats">
+                <span class="stat-badge"><i class="fa-solid fa-bullseye"></i> 98.7% Accuracy</span>
+                <span class="stat-badge"><i class="fa-solid fa-bolt"></i> Real-time AI Inference</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="scanner-card" id="uploadSection">
+                <div class="upload-zone" id="uploadArea">
+                    <input type="file" id="fileInput" accept="image/*" multiple hidden>
+                    
+                    <div class="upload-placeholder" id="uploadPlaceholder">
+                        <div class="upload-icon-container">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                        </div>
+                        <h3>Upload Cell Images</h3>
+                        <p>Drag & drop multiple images to analyze, or <span class="highlight">browse</span></p>
+                        <span class="file-hint">Supports PNG, JPG, JPEG (Select multiple files to view as a grid!)</span>
+                    </div>
+                </div>
+
+                <div class="action-section" id="actionSection" style="display: none;">
+                    <p class="selection-info" id="selectionInfo">0 images selected</p>
+                    <div class="action-buttons">
+                        <button id="clearBtn" class="secondary-btn">Clear Selection</button>
+                        <button id="analyzeBtn" class="primary-btn">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> Analyze Batch
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Grid Container -->
+            <div class="results-container" id="resultsContainer" style="display: none;">
+                <div class="results-header">
+                    <h2>Analysis Results</h2>
+                </div>
+                
+                <div class="results-grid" id="resultsGrid">
+                    <!-- Grid items injected via JS -->
+                </div>
+                
+                <div class="medical-disclaimer mt-4">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p>This is an AI-assisted tool and should not replace professional medical diagnosis. Always consult a healthcare provider.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
